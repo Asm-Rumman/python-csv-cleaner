@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "csvcleaner"
+version = "0.1.0"
+description = "Clean messy CSV files (names, phones, emails, dates, numbers) with a JSON rules file"
+requires-python = ">=3.9"
+
+[project.scripts]
+csvcleaner = "csvcleaner.cli:main"
+
+[tool.setuptools]
+packages = ["csvcleaner"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
