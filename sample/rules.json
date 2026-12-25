@@ -1,0 +1,5 @@
+{
+  "columns": {"Name": "name", "Phone": "phone", "Email": "email", "Joined": "date", "Amount": "number"},
+  "dedupe_on": ["Phone"],
+  "required": ["Name"]
+}
